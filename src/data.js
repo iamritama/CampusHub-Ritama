@@ -1,0 +1,6 @@
+export const initialEvents = [
+  { id: 1, title: "TechFest 2026", category: "Technology", date: "2026-12-18", time: "10:00 AM", venue: "Main Auditorium", description: "A day of innovation, coding challenges, robotics demonstrations and exciting technology talks.", organizer: "Computer Application Department", seats: 120, color: "violet", image: "💻" },
+  { id: 2, title: "Cultural Carnival", category: "Cultural", date: "2026-12-22", time: "04:00 PM", venue: "College Ground", description: "Celebrate music, dance, art and the diverse talents of our campus community.", organizer: "Cultural Committee", seats: 200, color: "orange", image: "🎭" },
+  { id: 3, title: "Startup & Innovation Meet", category: "Workshop", date: "2027-01-08", time: "11:00 AM", venue: "Seminar Hall 2", description: "Meet founders, learn how ideas become products and pitch your own startup concept.", organizer: "Innovation Cell", seats: 80, color: "blue", image: "🚀" },
+  { id: 4, title: "Annual Sports Day", category: "Sports", date: "2027-01-15", time: "08:30 AM", venue: "Sports Complex", description: "A full day of track events, team games and friendly competition.", organizer: "Sports Committee", seats: 150, color: "green", image: "🏆" }
+];
