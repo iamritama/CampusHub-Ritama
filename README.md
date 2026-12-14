@@ -1,62 +1,100 @@
 # CampusHub – Campus Event Management System
 
-A React JS frontend capstone project for the Frontend Development Lab assignment.
+**Designed & Developed by Ritama Ghosh**
 
-## Features
-- Home page and student dashboard
-- Browse events with search and category filter
-- Event details and student event registration
-- My Registrations with cancellation
-- Admin dashboard with create, edit and delete event features
-- React Router navigation
-- React lazy loading with `React.lazy()` and `Suspense`
-- React Hooks (`useState`, `useEffect`, `useMemo`, `useContext`)
-- Local Storage persistence
-- Responsive layout for desktop and mobile
+CampusHub is a modern and responsive Campus Event Management System developed to help students explore campus events, register for events, and manage event activities through an admin dashboard.
 
-## Requirements
-Install Node.js (LTS) and VS Code.
+## Live Website
 
-## Run locally
-1. Extract the ZIP.
-2. Open the `campus-event-management` folder in VS Code.
-3. Open Terminal > New Terminal.
-4. Run:
+https://campus-hub-ritama.vercel.app/
+
+## Project Overview
+
+CampusHub provides a centralized platform where students can discover upcoming campus events, view event information, and register for activities. Administrators can manage events through a dedicated dashboard.
+
+## Key Features
+
+### Student Features
+- Browse campus events.
+- Search and filter events.
+- View detailed event information.
+- Register for events.
+- View personal event registrations.
+
+### Admin Features
+- Admin dashboard.
+- Add new events.
+- Edit existing events.
+- Delete events.
+- Manage event information.
+
+### Other Features
+- Responsive user interface.
+- Modern premium design.
+- React Router navigation.
+- Local Storage data persistence.
+
+## Technologies Used
+
+- React.js
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- Lucide React Icons
+- Browser Local Storage
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/iamritama/CampusHub-Ritama.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd CampusHub-Ritama
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
+```
+
+### 4. Start the development server
+
+```bash
 npm run dev
 ```
 
-5. Open the local URL printed in the terminal (usually http://localhost:5173).
+Open the local URL displayed in your terminal.
 
-## Demo usage
-- The app starts in Student view. Use the selector at the top-right to switch between Student view and Admin view.
-- Student: browse an event, open details, register, then open My Registrations.
-- Admin: switch to Admin view, open Manage events, add/edit/delete events.
-- Data is stored in browser Local Storage. To reset demo data, open browser developer tools > Application > Local Storage and clear the keys beginning with `campus_`.
-
-## Deployment
-### GitHub
-Create a new GitHub repository, then in the project terminal run:
+### 5. Build the project
 
 ```bash
-git init
-git add .
-git commit -m "CampusHub capstone project"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
+npm run build
 ```
 
-### Vercel
-1. Push the project to GitHub.
-2. Sign in to Vercel and choose Add New > Project.
-3. Import the GitHub repository.
-4. Framework preset: Vite. Build command: `npm run build`. Output directory: `dist`.
-5. Click Deploy.
+## Data Storage
 
-## Important notes for presentation
-- This is a frontend demonstration. The Student/Admin selector is a demo role switch, not secure authentication.
-- Local Storage is browser-specific; data does not sync between different devices.
-- Sample event dates are demonstration data and can be edited in Admin view.
+This academic demonstration project uses browser Local Storage to save event and registration data. Data is stored locally in the browser and is not shared through a central backend database.
+
+The Student/Admin role switching is intended for demonstration purposes and is not secure authentication.
+
+## Developer Information
+
+**Developer:** Ritama Ghosh
+
+**Project Name:** CampusHub
+
+**Project Type:** Campus Event Management System
+
+**Purpose:** Academic Project / College Demonstration
+
+---
+
+Developed with dedication by **Ritama Ghosh**.
